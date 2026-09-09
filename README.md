@@ -11,7 +11,7 @@ My strongest languages are Python and C++, and I enjoy applying my strong progra
 
 **Also built:**
 
-* **Luminate Trends** — product trend fit analyzer; top-5 at Hack the Coast that led to a follow-up sponsor demo
+* **Luminate Trends** — product trend fit analyzer; top-4 at Hack the Coast that led to a follow-up sponsor demo
 * **ZotShare** — blockchain-powered rideshare app for UCI students; 2nd place at UCI Blockchain hackathon
 
 I’m continuing to explore different areas of computer science by building projects that strengthen my software engineering skills and solve real problems!
